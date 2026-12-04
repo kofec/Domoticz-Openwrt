@@ -504,6 +504,12 @@ config DOMOTICZ-NG_HW_SBFSPOT
 	help
 	  SBFSpot (SMA)
 
+config DOMOTICZ-NG_HW_SHELLY
+	bool "SHELLY: Shelly devices (local)"
+	default n
+	help
+	  Shelly devices (local)
+
 config DOMOTICZ-NG_HW_SOLAREDGE
 	bool "SOLAREDGE: SolarEdge via Web API"
 	default n
