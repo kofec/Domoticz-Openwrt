@@ -12,11 +12,11 @@ PKG_VERSION_MAJOR:=2026.4
 # Sources come from the openwrt branch of github.com/kofec/domoticz:
 # upstream development plus our commits (OpenWrt build fixes, hardware
 # selection, Enigma2, TinyTuya) instead of patches in this feed.
-# PKG_VERSION_PATCH = upstream revision the branch sits on (6eecd4a3).
+# PKG_VERSION_PATCH = upstream revision the branch sits on (6b964c3b).
 # Every PKG_COMMIT is tagged openwrt-$(PKG_VERSION)-r<release> in the fork,
 # so it stays downloadable after the branch is rebased.
-PKG_VERSION_PATCH:=18708
-PKG_COMMIT:=e93e74dfec8b84b1ae648146ce529fc44861e0fa
+PKG_VERSION_PATCH:=18736
+PKG_COMMIT:=387a6c1ec6562973b2f0a2b9cf66ac962bdbfd9d
 PKG_VERSION:=$(PKG_VERSION_MAJOR).$(PKG_VERSION_PATCH)
 PKG_RELEASE:=1
 
@@ -32,7 +32,7 @@ PKG_SOURCE_SUBMODULES:=extern/libwebem
 PKG_SOURCE_SUBDIR:=$(PKG_NAME)-$(PKG_COMMIT)
 PKG_SOURCE:=$(PKG_SOURCE_SUBDIR).tar.zst
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_COMMIT)
-PKG_MIRROR_HASH:=f9e5241bc302360a251433152a2e3aedf873a4b1c6e920f3296475fdd40ca2f7
+PKG_MIRROR_HASH:=a5c404ca4aea995cb07b8acefd15e5c631f5c56ecd3140d9b4d1ecfa134d41bc
 
 PKG_LICENSE:=GPL-3.0
 PKG_LICENSE_FILES:=License.txt
