@@ -173,7 +173,7 @@ config DOMOTICZ-NG_HW_ENIGMA2
 	  Enigma2 receiver
 
 config DOMOTICZ-NG_HW_TUYALAN
-	bool "TUYALAN: TinyTuya (Cloud)"
+	bool "TUYALAN: TinyTuya (Cloud, native)"
 	default n
 	help
 	  TinyTuya devices discovered through the Tuya IoT Cloud.
