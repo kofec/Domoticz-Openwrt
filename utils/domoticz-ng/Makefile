@@ -16,9 +16,9 @@ PKG_VERSION_MAJOR:=2026.4
 # Every PKG_COMMIT is tagged openwrt-$(PKG_VERSION)-r<release> in the fork,
 # so it stays downloadable after the branch is rebased.
 PKG_VERSION_PATCH:=18736
-PKG_COMMIT:=fa3ece1d933d3e4cc39ff4ccc1e6317695ec6a3e
+PKG_COMMIT:=9b39a2eab467ffdff292cfd1aa59eed156922e48
 PKG_VERSION:=$(PKG_VERSION_MAJOR).$(PKG_VERSION_PATCH)
-PKG_RELEASE:=11
+PKG_RELEASE:=12
 
 # The web server is the extern/libwebem submodule, which GitHub archive
 # tarballs leave empty, so clone with git and pull in that one submodule
@@ -32,7 +32,7 @@ PKG_SOURCE_SUBMODULES:=extern/libwebem
 PKG_SOURCE_SUBDIR:=$(PKG_NAME)-$(PKG_COMMIT)
 PKG_SOURCE:=$(PKG_SOURCE_SUBDIR).tar.zst
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_COMMIT)
-PKG_MIRROR_HASH:=34d5a931f0a19487946a68e388d7f602740b110aa3566914047dc78f17e6785e
+PKG_MIRROR_HASH:=f488903a0febc863115505033b470477383b182d7e5c9c74dfcb4a45ee273e4f
 
 PKG_LICENSE:=GPL-3.0
 PKG_LICENSE_FILES:=License.txt
